@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Rust ---
+/target/
+**/*.rs.bk
+*.pdb
+
+# --- Ringside local data (embedded DBs) ---
+/data/
+*.duckdb
+*.duckdb.wal
+*.lance/
+
+# --- Secrets: never commit credentials ---
+.env
+.env.*
+*.pem
+*.key
